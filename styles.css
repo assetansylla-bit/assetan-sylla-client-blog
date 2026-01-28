@@ -1,0 +1,30 @@
+body {
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+}
+
+h1,h2 {
+    text-align: center;
+}
+ul {
+    width: 500px;
+    margin: 0px auto;
+}
+nav li {
+    display: inline-block;
+}
+a {
+   display: inline-block;
+   border: 1px solid #c2cfc2;
+   font-family: "Rancho", cursive;
+   font-weight: 400;
+}
+
+a:hover {
+    background: #f8ead0;
+}
+
+.button {
+    background: #c2cfc2;
+}
